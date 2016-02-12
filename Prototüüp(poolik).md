@@ -1,0 +1,1 @@
+## Pöidlapüüdja prototüüp piltide näol.
