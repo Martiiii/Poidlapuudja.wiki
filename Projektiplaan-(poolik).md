@@ -3,16 +3,16 @@
 tekst
 ## Meeksonna ja rolli kirjeldus
 ### Kuidas te näete et teie meeskonnas rollid jagunevad?
-tekst
+Rollid jaotavad vastavalt vajadusele, see selgub töö käigus.
 ### Kes tegeleb millega meeskonnas? 
-tekst
+Otseselt kivist rolle ei ole. Iga liige küll üritab erinevaid võtteid korraga teha, aga ilmselt suuremate võtetega läheb rohkemaid liikmeid vaja ning seega jällegi kuidas tegelikult tegemised jaotuvad, selgub töö käigus.
 ### Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? 
-tekst
+Üritame teha kõike võrdselt, et kõik tegemised sobivad kõikidele liikmetele.
 ### Kes on projekti juht? Või eksperimenteerite ilma juhita? 
-tekst
+Otsustasime, et juhiks saab olema Marti Mutso.
 ### Kuidas jaotate ülesandeid? 
-tekst
+Lühemad/kergemad ülesanded üritame eraldi lahendada ja raskemad koos, et saaks kiiremini tehtud.
 ### Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 
-tekst
+Kõik liikmed panustavad nii palju kui võimalik. Ilmselt kui teistes ainetes on suured tööd tulemas või või muud aeganõudvad tegevused, siis saab vähem aega panustatud.
 ### Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus? 
-tekst
+Igaüks teeb oma kodus ning infot vahetame ja küsimusi küsime näiteks Skype teel.
