@@ -1,4 +1,4 @@
-## Pöidlapüüdja prototüüp piltide näol
+## Pöidlapüüdja prototüüp piltidel
 
 Pealehe vaade (eeldusel, et pole sisse logitud):
 ![](http://www.upload.ee/image/5560431/1.png)
