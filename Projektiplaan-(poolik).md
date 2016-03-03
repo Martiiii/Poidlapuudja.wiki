@@ -76,3 +76,6 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 * Projektiplaan 
 
 
+## Punktide plaan / Ajakava
+
+
