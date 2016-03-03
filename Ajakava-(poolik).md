@@ -1,5 +1,5 @@
-Kaldkirjas on tähistatud iga etapi vahetulemusel kontrollitavad.  
-Paksus kirjas on tähtajalised võtted, mis ei tohi hilineda.
+_Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.  
+**Paksus** kirjas on tähtajalised võtted, mis ei tohi hilineda.
 
 ## 1. etapp
 * **Rakenduse koodirepositooriumi üles seadmine**
