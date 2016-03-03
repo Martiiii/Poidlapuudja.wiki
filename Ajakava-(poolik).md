@@ -1,7 +1,7 @@
 _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.  
 **Paksus** kirjas on tähtajalised võtted, mis ei tohi hilineda.
 
-Kokku: 156,4p
+## Kokku: 156,4p
 
 ## 1. etapp: 4p
 * **Rakenduse koodirepositooriumi üles seadmine** (1p)
