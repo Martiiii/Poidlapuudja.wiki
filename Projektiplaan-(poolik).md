@@ -40,6 +40,27 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 
 ## Vastutusvaldkonnad
 
+**Marti**
+* HTML + CSS
+* Andmebaasi haldus
+* Andmete salvestamine andmebaasi
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+* CDN failide test
+
+**Tenno**
+* HTML + CSS
+* Andmebaasi haldus
+* Andmebaasi andmete esitamine
+* Leheosade hilisem laadimine
+* interaktiivne ehk rakendusesisene abiinfo
+
+**Karl-Martin**
+* HTML + CSS
+* Andmebaasi haldus
+* Agregeeritud andmete esitamine
+* AJAX viited
+* Meldimine
+
 
 
 
