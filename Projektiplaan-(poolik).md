@@ -17,23 +17,23 @@ Rollid jaotavad vastavalt vajadusele, see selgub töö käigus.
 
 Kellegil ei ole otsest rolli, vaid tegeletakse ülesannetega, mis vajavad parasjagu lahendamist. Suuremas osas koordineerib ülesannete jaotust projekti juht.
 
-**Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? **
+**Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?**
 
 Üritame teha kõike võrdselt, kuna soovime saada igas elemendis mingisugust kogemust.
 
-**Kes on projekti juht? Või eksperimenteerite ilma juhita? **
+**Kes on projekti juht? Või eksperimenteerite ilma juhita?**
 
 Projekti juhiks on Marti Mutso.
 
-**Kuidas jaotate ülesandeid? **
+**Kuidas jaotate ülesandeid?**
 
 Lühemad ülesanded jaotatakse liikmete vahel ära, kellegil kindlat ülesannet ei ole. 
 
-**Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? **
+**Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
 
 Kõik liikmed panustavad nii palju kui võimalik, kuid võib tekkida momente, kus mõnel rühmaliikmel võib olla vähem aega, kuid selle korvab ta hiljem rohkem tööd tehes.
 
-**Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus? **
+**Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**
 
 Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 
