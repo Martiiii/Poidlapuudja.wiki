@@ -46,6 +46,9 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 * Andmete salvestamine andmebaasi
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * CDN failide test
+* Andmete surumine
+* AJAX kasutamine
+* Mitmekeelne kasutajaliides
 
 **Tenno**
 * HTML + CSS
@@ -53,6 +56,9 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 * Andmebaasi andmete esitamine
 * Leheosade hilisem laadimine
 * interaktiivne ehk rakendusesisene abiinfo
+* Pangalingi kasutamine
+* Veebilehel sisu esitamine kaardil
+* Autoriseerimine
 
 **Karl-Martin**
 * HTML + CSS
@@ -60,6 +66,8 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 * Agregeeritud andmete esitamine
 * AJAX viited
 * Meldimine
+* Autentimine
+* Võrguühenduseta kasutatavus
 
 
 
