@@ -1,6 +1,6 @@
 # Käesolev etapp: 2
 # Punkte kokku:
 
-# 1. etapp:
+# 1. etapp: 1,8p
 * Rakenduse koodirepositooriumi üles seadmine
 * Prototüüp
