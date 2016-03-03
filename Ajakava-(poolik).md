@@ -15,6 +15,8 @@ Paksus kirjas on tähtajalised võtted, mis ei tohi hilineda.
 * _Veebilehitsejate tugi_
 * _Aknasuuruste tugi_
 * _Heade praktikate järgimine_
+* _Andmete salvestamine andmebaasi_
+* _Andmebaasi andmete esitamine_
 
 ## 3. etapp
 * _(X)HTML kehtivus_
