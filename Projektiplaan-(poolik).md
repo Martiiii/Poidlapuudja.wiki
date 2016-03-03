@@ -1,6 +1,13 @@
 # Projektiplaan (poolik)
 ## Tehnoloogiad
-tekst
+* HTML
+* CSS
+* PHP
+* SQL
+* Javascript
+* AJAX
+
+
 ## Meeskonna ja rolli kirjeldus
 ### Kuidas te näete et teie meeskonnas rollid jagunevad?
 Rollid jaotavad vastavalt vajadusele, see selgub töö käigus.
