@@ -17,6 +17,8 @@ Paksus kirjas on tähtajalised võtted, mis ei tohi hilineda.
 * _Heade praktikate järgimine_
 * _Andmete salvestamine andmebaasi_
 * _Andmebaasi andmete esitamine_
+* _Rakenduse ülesseadmine testkeskkonda_
+* _Projektiplaan_
 
 ## 3. etapp
 * _(X)HTML kehtivus_
