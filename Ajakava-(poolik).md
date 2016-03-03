@@ -8,6 +8,8 @@ _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.
 ## 2. etapp
 * **Projektiplaan**
 * **Rakenduse ülesseadmine testkeskkonda**
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine
 * _(X)HTML kehtivus_
 * _CSS kehtivus_
 * _Kujundus, sisu ja loogika on eraldatud_
@@ -15,8 +17,7 @@ _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.
 * _Veebilehitsejate tugi_
 * _Aknasuuruste tugi_
 * _Heade praktikate järgimine_
-* Andmete salvestamine andmebaasi
-* Andmebaasi andmete esitamine
+
 
 ## 3. etapp
 * _(X)HTML kehtivus_
