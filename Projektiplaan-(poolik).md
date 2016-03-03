@@ -23,3 +23,10 @@ Lühemad ülesanded jaotatakse liikmete vahel ära, kellegil kindlat ülesannet 
 Kõik liikmed panustavad nii palju kui võimalik, kuid võib tekkida momente, kus mõnel rühmaliikmel võib olla vähem aega, kuid selle korvab ta hiljem rohkem tööd tehes.
 ### Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus? 
 Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
+
+
+## Vastutusvaldkonnad
+
+
+
+
