@@ -9,7 +9,7 @@
 
 
 ## Meeskonna ja rolli kirjeldus
-### Kuidas te näete et teie meeskonnas rollid jagunevad?
+**Kuidas te näete et teie meeskonnas rollid jagunevad?**
 Rollid jaotavad vastavalt vajadusele, see selgub töö käigus.
 ### Kes tegeleb millega meeskonnas? 
 Kellegil ei ole otsest rolli, vaid tegeletakse ülesannetega, mis vajavad parasjagu lahendamist. Suuremas osas koordineerib ülesannete jaotust projekti juht.
