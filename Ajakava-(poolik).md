@@ -15,8 +15,8 @@ _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.
 * _Veebilehitsejate tugi_
 * _Aknasuuruste tugi_
 * _Heade praktikate järgimine_
-* _Andmete salvestamine andmebaasi_
-* _Andmebaasi andmete esitamine_
+* **Andmete salvestamine andmebaasi**
+* **Andmebaasi andmete esitamine**
 
 ## 3. etapp
 * _(X)HTML kehtivus_
