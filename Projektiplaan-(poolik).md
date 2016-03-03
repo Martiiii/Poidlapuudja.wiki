@@ -78,4 +78,4 @@ Igaüks teeb oma kodus, infot vahetame ja küsimusi küsime näiteks Skype teel.
 
 ## Punktide plaan / Ajakava
 
-
+[Ajakava on siin](https://github.com/Martiiii/Poidlapuudja/wiki/Ajakava-(poolik))
