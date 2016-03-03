@@ -2,8 +2,8 @@ Kaldkirjas on tähistatud iga etapi vahetulemusel kontrollitavad.
 Paksus kirjas on tähtajalised võtted, mis ei tohi hilineda.
 
 ## 1. etapp
-* Rakenduse koodirepositooriumi üles seadmine
-* Prototüüp  
+* **Rakenduse koodirepositooriumi üles seadmine**
+* **Prototüüp** 
 
 ## 2. etapp
 * **Projektiplaan**
