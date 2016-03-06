@@ -13,7 +13,7 @@
 ## Meeskonna ja rolli kirjeldus
 **Kuidas te näete et teie meeskonnas rollid jagunevad?**
 
-Rollid jaotavad vastavalt vajadusele, see selgub töö käigus.
+Rollid jaotuvad vastavalt vajadusele, see selgub töö käigus.
 
 **Kes tegeleb millega meeskonnas?** 
 
