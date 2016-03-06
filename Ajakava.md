@@ -14,7 +14,7 @@ _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.
 * Andmebaasi andmete esitamine (1.4p)
 * Agregeeritud andmete esitamine (1.4p)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1.4p)
-* Andmete surumine (4.2p)
+* Veebilehel sisu esitamine kaardil (4.2p)
 * _(X)HTML kehtivus_ (2p)
 * _CSS kehtivus_ (2p)
 * _Kujundus, sisu ja loogika on eraldatud_ (2p)
@@ -54,7 +54,7 @@ _Kaldkirjas_ on tähistatud iga etapi vahetulemusel kontrollitavad.
 ## 5. etapp: 23.4p
 * Interaktiivne ehk rakendusesisene abiinfo (0.8p)
 * Pangalingi kasutamine (2.4p)
-* Veebilehel sisu esitamine kaardil (2.4p)
+* Andmete surumine (2.4p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (2.4p)
 * Mitmekeelne kasutajaliides (2.4p)
 * _(X)HTML kehtivus_ (2p)
