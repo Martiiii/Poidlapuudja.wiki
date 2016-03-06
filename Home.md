@@ -7,4 +7,4 @@
 
 # 2. etapp: 
 * Projektiplaan
-* Testkeskkonna ülesseadmine
+* Testkeskkonna üles seadmine
