@@ -1,4 +1,4 @@
-# Projektiplaan (poolik)
+# Projektiplaan
 ## Tehnoloogiad
 * HTML
 * CSS
