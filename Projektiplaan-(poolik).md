@@ -6,6 +6,8 @@
 * SQL
 * Javascript
 * AJAX
+* Codeigniter
+* Bootstrap
 
 
 ## Meeskonna ja rolli kirjeldus
