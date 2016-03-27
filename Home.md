@@ -1,11 +1,11 @@
 # Käesolev etapp: 3
-## Punkte kokku: 11,5p
+## Punkte kokku: 34,6p
 
-## [1.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/1.-etapp) 1,8p
+## [1.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/1.-etapp) 5,5p
 * Rakenduse koodirepositooriumi ülesseadmine
 * Prototüüp
 
-## [2.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/2.-etapp) 9,7p
+## [2.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/2.-etapp) 29,1p
 * Projektiplaan
 * Testkeskkonna ülesseadmine
 * Agregeeritud andmete esitamine
