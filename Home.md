@@ -16,7 +16,7 @@
 
 
 
-## [3.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/3.-etapp) 
+## [3.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/3.-etapp) <- Meie esitatud võtted see etapp
 * Interaktiivne ehk rakendusesisene abiinfo
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * Autentimine (Facebook)
@@ -25,4 +25,5 @@
 * Mitmekeelne kasutajaliides
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * CSS/HTML/WCAG 2.0 AA kehtivus
+* ja muud kehtivused/iga etapp kontrollitavad
 
