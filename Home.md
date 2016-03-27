@@ -24,4 +24,5 @@
 * Veebilehel sisu esitamine kaardil
 * Mitmekeelne kasutajaliides
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* CSS/HTML/WCAG 2.0 AA kehtivus
 
