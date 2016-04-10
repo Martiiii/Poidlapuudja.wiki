@@ -16,7 +16,7 @@
 
 
 
-## [3.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/3.-etapp) <- Meie esitatud võtted see etapp
+## [3.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/3.-etapp) 30p
 * Interaktiivne ehk rakendusesisene abiinfo
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * Autentimine (Facebook)
