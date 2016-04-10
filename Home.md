@@ -27,3 +27,13 @@
 * CSS/HTML/WCAG 2.0 AA kehtivus
 * ja muud kehtivused/iga etapp kontrollitavad
 
+## [4.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/4.-etapp) 30p
+* Interaktiivne ehk rakendusesisene abiinfo
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+* Autentimine (Facebook)
+* AJAX kasutamine
+* Veebilehel sisu esitamine kaardil
+* Mitmekeelne kasutajaliides
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* CSS/HTML/WCAG 2.0 AA kehtivus
+* ja muud kehtivused/iga etapp kontrollitavad
