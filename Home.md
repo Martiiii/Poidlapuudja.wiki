@@ -29,7 +29,7 @@
 
 ## [4.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/4.-etapp) ?p
 * Leheosade hilisem laadimine
-* Meldimine
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * CDN failide test
 * Andmete surumine
 * Pangalingi kasutamine
