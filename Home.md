@@ -1,5 +1,5 @@
 # Käesolev etapp: 3
-## Punkte kokku: 34,6p
+## Punkte kokku: 90,1p
 
 ## [1.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/1.-etapp) 5,5p
 * Rakenduse koodirepositooriumi ülesseadmine
@@ -27,7 +27,7 @@
 * CSS/HTML/WCAG 2.0 AA kehtivus
 * ja muud kehtivused/iga etapp kontrollitavad
 
-## [4.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/4.-etapp) ?p
+## [4.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/4.-etapp) 25.5p
 * Leheosade hilisem laadimine
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 * CDN failide test
