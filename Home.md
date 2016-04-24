@@ -39,3 +39,4 @@
 ## [5.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/5.-etapp) ?p
 * Ajax bookmarks
 * Parool on SHA256 soolatud
+* Kasutaja saab enda viimast aktiivset sõitu kustutada vaates "Minu sõidud"
