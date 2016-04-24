@@ -35,3 +35,7 @@
 * Pangalingi kasutamine
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * XML-põhiste keelte kooskasutus
+
+## [5.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/5.-etapp) ?p
+* Ajax bookmarks
+* Parool on SHA256 soolatud
