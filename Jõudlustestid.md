@@ -1,4 +1,6 @@
 # Apache JMeter
+Number of users: 25
+Loops: 25
 
 ### Summary report
 
