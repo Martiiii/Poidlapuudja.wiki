@@ -36,7 +36,12 @@
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * XML-põhiste keelte kooskasutus
 
-## [5.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/5.-etapp) ?p
+## [5.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/5.-etapp) 10.8p
 * Ajax bookmarks
 * Parool on SHA256 soolatud
 * Kasutaja saab enda viimast aktiivset sõitu kustutada vaates "Minu sõidud"
+
+## [6.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/6.-etapp) ?p
+* Automaattestid
+* Optimeerimine
+* Jõudlustestid
