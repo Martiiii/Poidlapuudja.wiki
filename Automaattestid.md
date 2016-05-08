@@ -2,7 +2,7 @@ Automaattestide loomiseks on kasutatud Firefoxi pluginat Selenium.
 
 Testitud on järgmisi funktsionaalsusi:
 
-1. Registreerimine - registreeritakse korrektne kasutaja ja vastu saadakse teade, mis kinnitab, et toimus registreerimine.
+*1. **Registreerimine** - registreeritakse korrektne kasutaja ja vastu saadakse teade, mis kinnitab, et toimus registreerimine.
 
 2. Registreerimine puuduliku infoga - kasutaja üritab registreerida kasutades kolme kohalist parooli. Vastu saab teate, et registreerimine ei õnnestunud.
 
