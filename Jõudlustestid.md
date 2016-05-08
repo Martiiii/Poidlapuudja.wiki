@@ -1,6 +1,4 @@
 # Apache JMeter
-Number of users: 25
-Loops: 25
 
 ### Summary report
 
@@ -9,3 +7,7 @@ Loops: 25
 ### Response time graph
 
 ![](http://www.upload.ee/image/5791267/Response_Time_Graph.png)
+
+Number of users: 25
+
+Loops: 25
