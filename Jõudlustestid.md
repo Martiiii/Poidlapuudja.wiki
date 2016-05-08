@@ -2,6 +2,8 @@
 
 ### Summary report
 
-![](http://www.upload.ee/image/5791267/Response_Time_Graph.png)
+![](http://www.upload.ee/image/5791275/summarygraph.png)
 
 ### Response time graph
+
+![](http://www.upload.ee/image/5791267/Response_Time_Graph.png)
