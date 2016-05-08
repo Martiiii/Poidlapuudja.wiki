@@ -16,7 +16,7 @@ Testitud on järgmisi funktsionaalsusi:
 
 * **Sõiduga liitumine** - Liitutakse sõiduga vajutades reale. Kontrollitakse, kas tuleb teade "Liitusid sõiduga".
 
-8. Sõiduga liitumine(juba liitunud selle sõiduga)** - Üritatakse liituda sõiduga, millega on juba varem liitutud. Saab vastu teate "Olete juba selle sõiduga liitunud".
+* **Sõiduga liitumine(juba liitunud selle sõiduga)** - Üritatakse liituda sõiduga, millega on juba varem liitutud. Saab vastu teate "Olete juba selle sõiduga liitunud".
 
 * **Sõidu tühistamine** - Tühistatakse sõit, vajutades reale. Kontrollitakse, kas vastu tuleb teade "Lahkusid sõidust".
 
