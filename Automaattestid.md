@@ -28,4 +28,6 @@ Testitud on järgmisi funktsionaalsusi:
 
 * **Välja logimine** - Logitakse välja ja kontrollitakse, kas saab uuesti sisse logida(ehk toimus välja logimine).
 
+Peale igat testimist tuleb testkasutaja andmebaasist manuaalselt kustutada, kõik muu on täpselt samas olekus nagu enne testimist.
+
 ![](http://puu.sh/oKizn/3d997ee706.png)
