@@ -1,4 +1,4 @@
-Automaattestide loomiseks on kasutatud Firefoxi pluginat Selenium.
+Automaattestide loomiseks on kasutatud Firefoxi pluginat Selenium. Testid asuvad Automaattestid kaustas.
 
 Testitud on järgmisi funktsionaalsusi:
 
