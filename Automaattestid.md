@@ -27,3 +27,5 @@ Testitud on järgmisi funktsionaalsusi:
 * **Sisselogimine valede andmetega** - Üritatakse sisse logida kasutades vale parooli, saab teate "Invalid username or password".
 
 * **Välja logimine** - Logitakse välja ja kontrollitakse, kas saab uuesti sisse logida(ehk toimus välja logimine).
+
+![](http://puu.sh/oKizn/3d997ee706.png)
