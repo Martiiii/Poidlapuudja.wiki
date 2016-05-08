@@ -22,7 +22,7 @@ Testitud on järgmisi funktsionaalsusi:
 
 * **Enda loodud sõidu kustutamine** - Kustutatakse sõit vajutades nupule "Kustuta".
 
-* **Sisse logimine kasutades Facebookiga** - logib sisse kasutades Facebooki. Kontrollib, kas kasutajat tervitatakse.
+* **Sisse logimine kasutades Facebookiga** - logib sisse kasutades Facebooki. Kontrollib, kas tekib võimalus välja logida(ehk on sisse loginud).
 
 * **Sisselogimine valede andmetega** - Üritatakse sisse logida kasutades vale parooli, saab teate "Invalid username or password".
 
