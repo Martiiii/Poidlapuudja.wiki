@@ -41,7 +41,10 @@
 * Parool on SHA256 soolatud
 * Kasutaja saab enda viimast aktiivset sõitu kustutada vaates "Minu sõidud"
 
-## [6.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/6.-etapp) ?p
+## [6.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/6.-etapp) 30p
 * Automaattestid
 * Optimeerimine
 * Jõudlustestid
+
+## [7.etapp:](https://github.com/Martiiii/Poidlapuudja/wiki/7.-etapp) ?p
+* Tabelite veergudel muutub kursori nool pointeriks.
